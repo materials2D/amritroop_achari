@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Amritroop Achari | Advanced Materials & Energy Systems</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0a0f1c;
+  --card:#111827;
+  --accent:#00e5ff;
+  --text:#e6edf3;
+  --muted:#8b9bb4;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.7;
+  overflow-x:hidden;
+}
+
+/* HERO */
+
+.hero{
+  padding:120px 10%;
+  text-align:center;
+  background: radial-gradient(circle at 30% 30%, #0f1b34, #0a0f1c 60%);
+}
+
+.hero h1{
+  font-size:3.2rem;
+  font-weight:800;
+  letter-spacing:-1px;
+}
+
+.hero p{
+  margin-top:20px;
+  font-size:1.2rem;
+  color:var(--muted);
+  max-width:800px;
+  margin-left:auto;
+  margin-right:auto;
+}
+
+.cta-buttons{
+  margin-top:40px;
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:14px 28px;
+  border-radius:40px;
+  text-decoration:none;
+  font-weight:600;
+  transition:0.3s;
+  border:1px solid var(--accent);
+}
+
+.primary{
+  background:var(--accent);
+  color:#000;
+}
+
+.secondary{
+  color:var(--accent);
+}
+
+.btn:hover{
+  transform:translateY(-4px);
+  box-shadow:0 15px 40px rgba(0,229,255,0.25);
+}
+
+/* NAV */
+
+nav{
+  position:sticky;
+  top:0;
+  background:rgba(10,15,28,0.85);
+  backdrop-filter:blur(10px);
+  padding:18px;
+  text-align:center;
+  border-bottom:1px solid #1f2937;
+  z-index:100;
+}
+
+nav a{
+  margin:0 20px;
+  text-decoration:none;
+  color:var(--text);
+  font-weight:500;
+}
+
+nav a:hover{
+  color:var(--accent);
+}
+
+/* SECTIONS */
+
+section{
+  padding:100px 10%;
+}
+
+.section-title{
+  font-size:2.2rem;
+  margin-bottom:50px;
+  color:var(--accent);
+}
+
+/* CARDS */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:var(--card);
+  padding:35px;
+  border-radius:20px;
+  transition:0.4s;
+  border:1px solid transparent;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+  border:1px solid var(--accent);
+  box-shadow:0 20px 50px rgba(0,229,255,0.12);
+}
+
+.card h3{
+  margin-bottom:15px;
+}
+
+/* PUBLICATIONS */
+
+.pub{
+  margin-bottom:20px;
+  padding:25px;
+  background:var(--card);
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.pub:hover{
+  background:#182234;
+}
+
+/* CONNECT */
+
+.connect-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+
+.connect-card{
+  background:var(--card);
+  padding:40px;
+  border-radius:20px;
+  text-align:center;
+  text-decoration:none;
+  color:var(--text);
+  transition:0.4s;
+  border:1px solid transparent;
+}
+
+.connect-card:hover{
+  transform:translateY(-8px);
+  border:1px solid var(--accent);
+  box-shadow:0 15px 40px rgba(0,229,255,0.15);
+}
+
+.connect-card .icon{
+  font-size:2.2rem;
+  margin-bottom:20px;
+}
+
+.connect-card p{
+  margin-top:10px;
+  color:var(--muted);
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:80px 20px;
+  border-top:1px solid #1f2937;
+  margin-top:80px;
+}
+
+footer .tag{
+  margin-top:10px;
+  color:var(--muted);
+  font-size:0.9rem;
+}
+
+/* ANIMATION */
+
+.fade{
+  opacity:0;
+  transform:translateY(30px);
+  transition:all 0.8s ease;
+}
+
+.fade.visible{
+  opacity:1;
+  transform:translateY(0);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <h1>Dr. Amritroop Achari</h1>
+  <p>
+    Engineering next-generation 2D membrane systems for hydrogen technologies,
+    electrochemical energy systems, and molecular separation.
+  </p>
+
+  <div class="cta-buttons">
+    <a href="CV__A_Achari.pdf" download class="btn primary">Download CV</a>
+    <a href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank" class="btn secondary">Google Scholar</a>
+  </div>
+</div>
+
+<nav>
+  <a href="#expertise">Expertise</a>
+  <a href="#publications">Publications</a>
+  <a href="#connect">Connect</a>
+</nav>
+
+<section id="expertise">
+  <h2 class="section-title">Core Expertise</h2>
+  <div class="grid fade">
+
+    <div class="card">
+      <h3>2D Materials Engineering</h3>
+      Graphene oxide, MoS₂, van der Waals heterostructures,
+      ion transport tuning and nanoscale architecture control.
+    </div>
+
+    <div class="card">
+      <h3>Hydrogen & Electrolysers</h3>
+      Membrane design for hydrogen crossover mitigation,
+      stability optimisation and performance scaling.
+    </div>
+
+    <div class="card">
+      <h3>Gas Separation & CO₂ Capture</h3>
+      Selective molecular transport,
+      adsorption-driven separation technologies.
+    </div>
+
+    <div class="card">
+      <h3>Advanced Characterisation</h3>
+      XRD, XPS, SEM, TEM, AFM,
+      electrochemical systems and structure-property analysis.
+    </div>
+
+  </div>
+</section>
+
+<section id="publications">
+  <h2 class="section-title">Selected Publications</h2>
+  <div id="pub-list" class="fade"></div>
+</section>
+
+<section id="connect">
+  <h2 class="section-title">Connect & Collaborate</h2>
+
+  <div class="connect-grid fade">
+
+    <a class="connect-card" href="CV__A_Achari.pdf" download>
+      <div class="icon">⬇</div>
+      <h3>Download CV</h3>
+      <p>Full academic & research profile</p>
+    </a>
+
+    <a class="connect-card" href="https://scholar.google.com/citations?user=YOUR_SCHOLAR_ID" target="_blank">
+      <div class="icon">🎓</div>
+      <h3>Google Scholar</h3>
+      <p>Publications & citation metrics</p>
+    </a>
+
+    <a class="connect-card" href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/" target="_blank">
+      <div class="icon">💼</div>
+      <h3>LinkedIn</h3>
+      <p>Industry collaborations & professional network</p>
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  © 2026 Dr. Amritroop Achari
+  <div class="tag">
+    Hydrogen Technologies • Ion Transport Engineering • Advanced Membrane Systems
+  </div>
+</footer>
+
+<script>
+// Dynamic publications
+const publications = [
+{
+title:"pH-dependent water permeability switching and its memory in MoS₂ membranes",
+journal:"Nature (2023)"
+},
+{
+title:"Alternating superconducting and charge density wave monolayers within bulk 6R-TaS₂",
+journal:"Nano Letters (2022)"
+},
+{
+title:"High performance MoS₂ membranes: Effect of thermally driven phase transition on CO₂ separation",
+journal:"Energy & Environmental Science (2016)"
+},
+{
+title:"Casting molecular channels through domain formation: Graphene oxide membranes for H₂/CO₂ separation",
+journal:"J. Mater. Chem. A (2016)"
+}
+];
+
+const container = document.getElementById("pub-list");
+
+publications.forEach(pub=>{
+  const div=document.createElement("div");
+  div.className="pub";
+  div.innerHTML=`<strong>${pub.title}</strong><br><em>${pub.journal}</em>`;
+  container.appendChild(div);
+});
+
+// Fade-in animation
+const faders=document.querySelectorAll('.fade');
+
+const appearOptions={threshold:0.2};
+
+const appearOnScroll=new IntersectionObserver(function(entries,observer){
+  entries.forEach(entry=>{
+    if(!entry.isIntersecting)return;
+    entry.target.classList.add('visible');
+    observer.unobserve(entry.target);
+  });
+},appearOptions);
+
+faders.forEach(fader=>{
+  appearOnScroll.observe(fader);
+});
+</script>
+
+</body>
+</html>
