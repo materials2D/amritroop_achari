@@ -3,96 +3,114 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dr. Amritroop Achari | Materials Scientist</title>
+<title>Dr. Amritroop Achari | 2D Materials & Energy</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    font-family: 'Inter', sans-serif;
+:root {
+  --bg: #0b0f19;
+  --card: #121826;
+  --accent: #00d4ff;
+  --text: #e6edf3;
+  --muted: #94a3b8;
 }
 
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Inter',sans-serif; }
+
 body {
-    background: #0f172a;
-    color: #f1f5f9;
-    line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+  line-height:1.7;
 }
 
 header {
-    padding: 80px 20px;
-    text-align: center;
-    background: linear-gradient(135deg, #1e293b, #0f172a);
+  padding:100px 10%;
+  text-align:center;
+  background: linear-gradient(135deg,#0b0f19,#111827);
 }
 
 header h1 {
-    font-size: 3rem;
-    font-weight: 700;
+  font-size:3rem;
+  font-weight:700;
 }
 
 header p {
-    margin-top: 15px;
-    font-size: 1.2rem;
-    color: #94a3b8;
+  margin-top:15px;
+  color:var(--muted);
+  font-size:1.2rem;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:25px;
+  padding:12px 24px;
+  background:var(--accent);
+  color:#000;
+  text-decoration:none;
+  border-radius:30px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn:hover {
+  transform:translateY(-3px);
+  box-shadow:0 10px 25px rgba(0,212,255,0.3);
 }
 
 nav {
-    position: sticky;
-    top: 0;
-    background: #0f172a;
-    padding: 15px;
-    text-align: center;
-    border-bottom: 1px solid #1e293b;
+  position:sticky;
+  top:0;
+  background:#0b0f19;
+  padding:15px;
+  text-align:center;
+  border-bottom:1px solid #1f2937;
+  z-index:100;
 }
 
 nav a {
-    margin: 0 15px;
-    text-decoration: none;
-    color: #f1f5f9;
-    font-weight: 500;
+  margin:0 20px;
+  color:var(--text);
+  text-decoration:none;
+  font-weight:500;
 }
 
-nav a:hover {
-    color: #38bdf8;
-}
+nav a:hover { color:var(--accent); }
 
 section {
-    padding: 80px 10%;
+  padding:80px 10%;
 }
 
 .section-title {
-    font-size: 2rem;
-    margin-bottom: 40px;
-    color: #38bdf8;
+  font-size:2rem;
+  margin-bottom:40px;
+  color:var(--accent);
 }
 
 .card {
-    background: #1e293b;
-    padding: 25px;
-    border-radius: 12px;
-    margin-bottom: 25px;
-    transition: 0.3s;
+  background:var(--card);
+  padding:25px;
+  border-radius:16px;
+  margin-bottom:25px;
+  transition:0.3s;
 }
 
 .card:hover {
-    transform: translateY(-5px);
-    background: #273549;
+  transform:translateY(-5px);
+  background:#1c2435;
 }
 
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
 }
 
 footer {
-    text-align: center;
-    padding: 30px;
-    background: #0f172a;
-    border-top: 1px solid #1e293b;
-    color: #94a3b8;
+  text-align:center;
+  padding:40px;
+  border-top:1px solid #1f2937;
+  color:var(--muted);
 }
 </style>
 </head>
@@ -100,106 +118,128 @@ footer {
 <body>
 
 <header>
-    <h1>Dr. Amritroop Achari</h1>
-    <p>PhD | 2D Materials | Membrane Science | Clean Energy Technologies</p>
+  <h1>Dr. Amritroop Achari</h1>
+  <p>2D Materials | Membrane Science | Hydrogen & Clean Energy Systems</p>
+  <p>📧 aachari@outlook.com      📍 Manchester, United Kingdom </p>  
+  </div>
 </header>
 
 <nav>
-    <a href="#about">About</a>
-    <a href="#research">Research</a>
-    <a href="#skills">Skills</a>
-    <a href="#publications">Publications</a>
-    <a href="#contact">Contact</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#publications">Publications</a>
+  <a href="#connect">Connnect</a>
 </nav>
 
 <section id="about">
-    <h2 class="section-title">About Me</h2>
-    <div class="card">
-        <p>
-        I am a PhD-qualified materials scientist with over 10 years of experience in advanced materials,
-        2D membranes, and clean energy systems. My research focuses on tailoring layered materials
-        for hydrogen technologies, CO₂ separation, electrochemical systems, and next-generation
-        sustainable energy applications.
-        </p>
-    </div>
-</section>
-
-<section id="research">
-    <h2 class="section-title">Research Focus</h2>
-    <div class="card">
-        <h3>2D Materials & Membranes</h3>
-        <p>Graphene oxide, MoS₂, van der Waals heterostructures, ion transport engineering.</p>
-    </div>
-
-    <div class="card">
-        <h3>Hydrogen & Electrolysers</h3>
-        <p>Membrane design for hydrogen crossover mitigation and water electrolysis systems.</p>
-    </div>
-
-    <div class="card">
-        <h3>Gas Separation & CO₂ Capture</h3>
-        <p>Selective molecular transport and adsorption-based separation technologies.</p>
-    </div>
+  <h2 class="section-title">About</h2>
+  <div class="card">
+    PhD-qualified materials scientist with 10+ years of experience in
+    advanced layered materials, ion transport engineering, hydrogen
+    electrolysers, and CO₂ separation technologies. Currently based at
+    the University of Manchester, working on next-generation 2D membrane systems.
+  </div>
 </section>
 
 <section id="skills">
-    <h2 class="section-title">Technical Skills</h2>
-    <div class="skills-grid">
-        <div class="card">
-            <h3>Material Characterization</h3>
-            <p>XRD, XPS, SEM, TEM, AFM, FTIR, UV-Vis, Raman</p>
-        </div>
-
-        <div class="card">
-            <h3>Electrochemical Techniques</h3>
-            <p>Voltammetry, Impedance Spectroscopy, Electrolysis Systems</p>
-        </div>
-
-        <div class="card">
-            <h3>Data & Modelling</h3>
-            <p>Python, Experimental Design (DoE), Structure–Property Analysis</p>
-        </div>
-
-        <div class="card">
-            <h3>Process Development</h3>
-            <p>Membrane fabrication, scale-up strategies, filtration systems</p>
-        </div>
+  <h2 class="section-title">Core Expertise</h2>
+  <div class="skills-grid">
+    <div class="card">
+      <h3>2D Materials & Membranes</h3>
+      Graphene oxide, MoS₂, heterostructures, selective ion transport
     </div>
+    <div class="card">
+      <h3>Characterization</h3>
+      XRD, XPS, SEM, TEM, AFM, FTIR, UV-Vis, Electrochemical systems
+    </div>
+    <div class="card">
+      <h3>Hydrogen & Energy</h3>
+      Electrolysers, crossover mitigation, energy storage interfaces
+    </div>
+    <div class="card">
+      <h3>Data & Modelling</h3>
+      Python, DoE, structure–property optimisation
+    </div>
+  </div>
 </section>
 
 <section id="publications">
-    <h2 class="section-title">Selected Publications</h2>
-    <div class="card">
-        <p>
-        Hu et al., Nature (2023) – pH-dependent water permeability switching in MoS₂ membranes.
-        </p>
-    </div>
-
-    <div class="card">
-        <p>
-        Achari et al., Nano Letters (2022) – Superconducting and charge density wave monolayers in 6R-TaS₂.
-        </p>
-    </div>
-
-    <div class="card">
-        <p>
-        Achari & Eswaramoorthy, Energy & Environmental Science (2016) – High performance MoS₂ membranes for CO₂ separation.
-        </p>
-    </div>
+  <h2 class="section-title">Selected Publications</h2>
+  <div id="pub-list"></div>
 </section>
 
-<section id="contact">
-    <h2 class="section-title">Contact</h2>
-    <div class="card">
-        <p>Email: aachari@outlook.com</p>
-        <p>Location: Manchester, United Kingdom</p>
-        <p>Affiliation: University of Manchester</p>
+<section id="connect">
+    <h2 class="section-title">Connect</h2>
+  
+    <div style="display:flex; flex-wrap:wrap; gap:20px; justify-content:center;">
+  
+      <a class="card" href="CV__A_Achari.pdf" download style="text-align:center; text-decoration:none; color:inherit; min-width:220px;">
+        <h3>📄 Download CV</h3>
+        <p>Full academic CV (PDF)</p>
+      </a>
+  
+      <a class="card" 
+         href="https://scholar.google.com/citations?user=QSmGdGkAAAAJ&hl=en" 
+         target="_blank"
+         style="text-align:center; text-decoration:none; color:inherit; min-width:220px;">
+        <h3>🎓 Google Scholar</h3>
+        <p>Publications & Citations</p>
+      </a>
+  
+      <a class="card" 
+         href="https://www.linkedin.com/in/amritroop-achari/" 
+         target="_blank"
+         style="text-align:center; text-decoration:none; color:inherit; min-width:220px;">
+        <h3>💼 LinkedIn</h3>
+        <p>Professional Profile</p>
+      </a>
+  
     </div>
+  </section>
+  
+  <footer>
+    <div style="margin-bottom:15px;">
+      © 2026 Dr. Amritroop Achari
+    </div>
+  
+    <div style="font-size:0.9rem; color:var(--muted);">
+      2D Materials • Membrane Science • Hydrogen Technologies • Clean Energy Systems
+    </div>
+  </footer>
 </section>
 
-<footer>
-    © 2026 Dr. Amritroop Achari | Materials Scientist
-</footer>
+
+<script>
+// ===== Dynamic Publication List =====
+
+const publications = [
+  {
+    title: "pH-dependent water permeability switching and its memory in MoS₂ membranes",
+    journal: "Nature (2023)"
+  },
+  {
+    title: "Alternating superconducting and charge density wave monolayers in 6R-TaS₂",
+    journal: "Nano Letters (2022)"
+  },
+  {
+    title: "High performance MoS₂ membranes for CO₂ separation",
+    journal: "Energy & Environmental Science (2016)"
+  },
+  {
+    title: "Graphene oxide membranes for H₂/CO₂ separation",
+    journal: "J. Mater. Chem. A (2016)"
+  }
+];
+
+const pubContainer = document.getElementById("pub-list");
+
+publications.forEach(pub => {
+  const div = document.createElement("div");
+  div.className = "card";
+  div.innerHTML = `<strong>${pub.title}</strong><br><em>${pub.journal}</em>`;
+  pubContainer.appendChild(div);
+});
+</script>
 
 </body>
 </html>
